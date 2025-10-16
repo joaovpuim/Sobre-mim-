@@ -1,4 +1,3 @@
-# Sobre-mim-
 Olá! 👋🏻 
 Sou João Victor, estudante de Big Data para Negócios e estagiário de Administração de Banco de Dados (DBA) na Prodam.
 Tenho paixão por engenharia e análise de dados, buscando sempre transformar informações em insights úteis e decisões mais inteligentes.
